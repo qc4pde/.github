@@ -58,11 +58,10 @@ and read the [charter](https://qc4pde.github.io/charter/).
 
 To join,
 [open a join request](https://github.com/qc4pde/join/issues/new?template=join.yml)
-while signed in to your own GitHub account (a free one is fine), and pick any
+while signed in to your own GitHub account, and pick any
 [committees](https://qc4pde.github.io/committees/) and domain areas you want.
 Once an approver accepts it, you are invited to this organization and its
-[member forum](https://github.com/qc4pde/forum/discussions), which only
-members can see.
+[member forum](https://github.com/qc4pde/forum/discussions).
 
 <p align="center">
   <b>Website:</b> <a href="https://qc4pde.github.io/">https://qc4pde.github.io</a>
