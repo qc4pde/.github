@@ -52,14 +52,17 @@ hardware people together around a shared, measurable research agenda.
 ### Get involved
 
 Participation is open to researchers, students, and practitioners working on
-any part of the quantum-PDE stack. See the
-[meetings](https://qc4pde.github.io/meetings/), read the
-[charter](https://qc4pde.github.io/charter/), or
-[join the consortium](https://qc4pde.github.io/#join).
+any part of the quantum-PDE stack. The full consortium meets monthly online;
+see the [meeting schedule, agendas, and minutes](https://qc4pde.github.io/meetings/)
+and read the [charter](https://qc4pde.github.io/charter/).
 
-Members talk in the
-[member forum](https://github.com/qc4pde/forum/discussions), which is open to
-qc4pde organization members only.
+To join,
+[open a join request](https://github.com/qc4pde/join/issues/new?template=join.yml)
+while signed in to your own GitHub account (a free one is fine), and pick any
+[committees](https://qc4pde.github.io/committees/) and domain areas you want.
+Once an approver accepts it, you are invited to this organization and its
+[member forum](https://github.com/qc4pde/forum/discussions), which only
+members can see.
 
 <p align="center">
   <b>Website:</b> <a href="https://qc4pde.github.io/">https://qc4pde.github.io</a>
