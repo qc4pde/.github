@@ -57,6 +57,10 @@ any part of the quantum-PDE stack. See the
 [charter](https://qc4pde.github.io/charter/), or
 [join the consortium](https://qc4pde.github.io/#join).
 
+Members talk in the
+[member forum](https://github.com/qc4pde/forum/discussions), which is open to
+qc4pde organization members only.
+
 <p align="center">
   <b>Website:</b> <a href="https://qc4pde.github.io/">https://qc4pde.github.io</a>
 </p>
