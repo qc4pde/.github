@@ -2,18 +2,49 @@
   <a href="https://qc4pde.github.io/">
     <picture>
       <source media="(prefers-color-scheme: dark)"
-              srcset="https://qc4pde.github.io/assets/img/logo/qc4pde-logo-dark.png">
+              srcset="https://raw.githubusercontent.com/qc4pde/.github/main/profile/qc4pde-logo-dark.png">
       <img alt="QC4PDE: Quantum Computing for Partial Differential Equations"
-           src="https://qc4pde.github.io/assets/img/logo/qc4pde-logo.png" width="560">
+           src="https://raw.githubusercontent.com/qc4pde/.github/main/profile/qc4pde-logo.png"
+           width="600">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  An international consortium connecting quantum-algorithm developers with
+  <i>An international consortium connecting quantum-algorithm developers with
   domain scientists to establish where quantum PDE solvers can deliver
-  practical utility, and what it will take to get there.
+  practical utility, and what it will take to get there.</i>
 </p>
+
+---
+
+Partial differential equations underpin much of science and engineering, from
+turbulent flow and structural design to climate modeling. Quantum algorithms
+for PDEs are advancing quickly, but practical advantage still turns on hard,
+open problems: state preparation, readout, circuit depth, and the path from
+today's noisy devices to fault-tolerant machines.
+
+Progress so far has come from groups working apart, on different equations,
+encodings, and hardware. QC4PDE brings applications, algorithms, software, and
+hardware people together around a shared, measurable research agenda.
+
+### What we work on
+
+- **[Benchmarks](https://qc4pde.github.io/committees/benchmarks/):** a common
+  set of problems, from textbook cases to grand challenges, with standards for
+  comparing results.
+- **[Software](https://qc4pde.github.io/committees/software/):** reusable
+  solver frameworks and tooling that keep codes and results usable over time.
+- **[Community](https://qc4pde.github.io/committees/steering/):** monthly
+  meetings, workshops, and outreach across the quantum-PDE stack.
+
+### Get involved
+
+Participation is open to researchers, students, and practitioners working on
+any part of the quantum-PDE stack. See the
+[meetings](https://qc4pde.github.io/meetings/), read the
+[charter](https://qc4pde.github.io/charter/), or
+[join the consortium](https://qc4pde.github.io/#join).
 
 <p align="center">
   <b>Website:</b> <a href="https://qc4pde.github.io/">https://qc4pde.github.io</a>
