@@ -42,12 +42,6 @@ hardware people together around a shared, measurable research agenda.
 
 - **[Q8020-CFD](https://github.com/Q8020-CFD):** Quantum 80/20 Benchmark for
   CFD, tracking the flow of quantum CFD toward industrial utility.
-  - [q8020-cfd-experiments](https://github.com/Q8020-CFD/q8020-cfd-experiments):
-    experiment configurations and harvested solver results.
-  - [q8020-cfd-experiments-aux](https://github.com/Q8020-CFD/q8020-cfd-experiments-aux):
-    auxiliary code for q8020-cfd-experiments.
-  - [q8020-cfd-metautil](https://github.com/Q8020-CFD/q8020-cfd-metautil):
-    helpers for metadata capture and management.
 
 ### Get involved
 
